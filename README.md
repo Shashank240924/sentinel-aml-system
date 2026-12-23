@@ -82,8 +82,7 @@ python -m streamlit run app.py
 
 ---
 
-### Sync your local folder afterward
-Since you created a new commit on GitHub, pull the new file down to your computer so your local repository stays up-to-date:
+
 
 ```
 git pull origin main
